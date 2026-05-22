@@ -1,56 +1,64 @@
 body {
     display: block;
+    position: relative;
+    min-height: 100vh;
 }
 
 .circle-container {
+    position: absolute;
     display: flex;
     justify-content: center;
     align-items: center;
     height: 200px;
     width: 200px;
     background-color: lightskyblue;
-    left: 0;
-    top: 50%;
-    transform: translateY(-10%) translateX(35%);
+    left: 70px;
+    top: 300px;
     border-radius: 50%;
 }
 
 .vertical-text {
+    position: absolute;
     left: 10px;
-    top: 50%;
+    top: 500px;
     color: white;
     font-family: Arial, Helvetica, sans-serif;
-    transform: translateY(600%) translateX(3%) rotate(-90deg);
+    transform: rotate(-90deg);
     transform-origin: left center;
     font-size: 26px;
     white-space: nowrap;
 }
 
-
-
 .imgofme img {
+    position: absolute;
     height: 320px;
     width: 240px;
-    left: 0;
-    top: 50%;
-    transform: translateY(-105%) translateX(21%);
+    left: 42px;
+    top: 200px;
 }
 
 .white-rectangle {
+    position: absolute;
     left: 0;
-    top: 50%;
+    top: 520px;
     width: 100%;
     height: 30px;
-    transform: translateY(calc(-33% + 193px));
     background-color: white;
 }
 
 .About-Me-Text {
     position: absolute;
-    left: calc(120px + 21%);
-    top: 60%;
-    transform: translateY(-105%);
+    left: 300px;
+    top: 300px;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     font-size: 20px;
     color: rgb(255, 255, 255);
+}
+
+.github-link-section {
+    position: absolute;
+    left: 50%;
+    top: 800px;
+    transform: translateX(-50%);
+    text-align: center;
 }
